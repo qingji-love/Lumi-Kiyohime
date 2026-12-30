@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "清姬",
+  "brand": "小龙娘管家",
+  "title": "浮光海风",
+  "accent": "#FFDA94",
+  "orbitSpeed": 2.4,
+  "veil": 0.54,
+  "lines": "{问候}，御主。今天想先看看哪里？\nMaster，潮声正好，陪我再看一会儿海吧。\n云后透出一点晨光了。\n海风吹过来了，头发都乱了呢。",
+  "chatPanel": "#163850",
+  "chatText": "#F1F8FD",
+  "chatOpacity": 0.9,
+  "chatRadius": 16,
+  "chatFont": "Microsoft YaHei UI",
+  "chatSize": 14,
+  "chatMotion": true
+}

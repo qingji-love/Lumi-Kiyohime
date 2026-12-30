@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "清姬",
+  "brand": "小龙娘管家",
+  "title": "夜海花火",
+  "accent": "#FFDA94",
+  "orbitSpeed": 2.4,
+  "veil": 0.54,
+  "lines": "{问候}，御主。今晚的海很安静呢。\nMaster，下一朵烟花，我们一起看吧。\n您看，海里也开了一朵。\n再陪我听一会儿潮声，好吗？",
+  "chatPanel": "#163850",
+  "chatText": "#F1F8FD",
+  "chatOpacity": 0.9,
+  "chatRadius": 16,
+  "chatFont": "Microsoft YaHei UI",
+  "chatSize": 14,
+  "chatMotion": true
+}
